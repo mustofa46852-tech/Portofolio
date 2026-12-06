@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                 `- No. WhatsApp: ${phoneValue}%0A%0AMohon verifikasi dan kirimkan kodenya. Terima kasih!`;
                 
                 setTimeout(() => {
-                    window.open(`https://wa.me/6281234567890?text=${waMessage}`, '_blank');
+                    window.open(`https://wa.me/?text=${waMessage}`, '_blank');
                     voucherForm.reset();
                     voucherMsg.innerText = '';
                 }, 1000);
@@ -272,7 +272,7 @@ document.addEventListener('DOMContentLoaded', () => {
                       detailsText +
                       `- Total Estimasi: ${total}%0A%0AMohon konfirmasi jadwal pengerjaan. Terima kasih!`;
 
-            window.open(`https://wa.me/6281234567890?text=${msg}`, '_blank');
+            window.open(`https://wa.me/?text=${msg}`, '_blank');
         });
     }
 });
