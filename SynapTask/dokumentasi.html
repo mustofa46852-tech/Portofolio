@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Dokumentasi SynapTask</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:46rem;margin:0 auto;padding:1.25rem;line-height:1.65;color:#1f2933;background:#fff}
+@media(prefers-color-scheme:dark){body{background:#0f141c;color:#e5e9f0}a{color:#7cc4ff}code,pre{background:#1a2230!important}th,td{border-color:#2e384d!important}}
+h1,h2{line-height:1.25}h1{font-size:1.7rem}h2{font-size:1.25rem;margin-top:2rem;border-bottom:1px solid #8884;padding-bottom:.25rem}
+pre,code{background:#f1f3f5;border-radius:6px;font-size:.9em}code{padding:.1em .35em}pre{padding:.8rem;overflow-x:auto}pre code{padding:0;background:none}
+table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #d0d5db;padding:.4rem .6rem;text-align:left}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Dokumentasi SynapTask</h1>
+</header>
+<h1 id="synaptask">SynapTask</h1>
+<p>Aplikasi to-do bertema &quot;Modern Todo &amp; Idea Growth&quot; (hasil
+rebranding dari NexusTask) dengan landing page dan aplikasi yang
+berjalan sepenuhnya di browser.</p>
+<h2 id="fitur">Fitur</h2>
+<ul>
+<li>Tambah, ubah, selesaikan, dan hapus tugas.</li>
+<li><strong>Folder</strong> untuk mengelompokkan tugas (tambah dan
+kelola lewat modal).</li>
+<li><strong>Pencarian</strong> tugas.</li>
+<li><strong>Tong sampah</strong>: tugas terhapus bisa dipulihkan;
+jumlahnya tampil sebagai penanda.</li>
+<li><strong>Pengingat tenggat</strong>
+(<code>checkDeadlines</code>).</li>
+<li><strong>Mode terang/gelap</strong>, bisa diganti dari sidebar atau
+tombol di mobile.</li>
+<li>Sidebar responsif dengan overlay di layar kecil.</li>
+<li>Sinkron antar tab browser lewat event <code>storage</code>.</li>
+<li>Input disanitasi (<code>escapeHtml</code>/<code>sanitizeHtml</code>)
+sebelum ditampilkan.</li>
+</ul>
+<h2 id="penyimpanan-data">Penyimpanan data</h2>
+<p>Semua data disimpan di <code>localStorage</code> browser perangkat.
+Tidak ada server dan tidak ada akun, jadi data tidak ikut pindah ke
+perangkat atau browser lain, dan hilang bila data situs dihapus.</p>
+<h2 id="teknologi">Teknologi</h2>
+<p>HTML, CSS, JavaScript murni.</p>
+<h2 id="struktur">Struktur</h2>
+<pre><code>SynapTask/
+├── index.html
+├── css/style.css
+├── js/script.js
+├── assets/image/ (SynapTask.png, logo-mark.png)
+└── dokumentasi.html</code></pre>
+<h2 id="cara-menjalankan">Cara menjalankan</h2>
+<p>Buka <code>index.html</code> di browser, atau
+<code>python -m http.server 8080</code> di folder ini.</p>
+<h2 id="deploy">Deploy</h2>
+<p>Statis, langsung bisa di GitHub Pages.</p>
+</body>
+</html>

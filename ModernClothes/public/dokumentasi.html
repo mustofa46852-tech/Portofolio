@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Dokumentasi ModernClothes</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:46rem;margin:0 auto;padding:1.25rem;line-height:1.65;color:#1f2933;background:#fff}
+@media(prefers-color-scheme:dark){body{background:#0f141c;color:#e5e9f0}a{color:#7cc4ff}code,pre{background:#1a2230!important}th,td{border-color:#2e384d!important}}
+h1,h2{line-height:1.25}h1{font-size:1.7rem}h2{font-size:1.25rem;margin-top:2rem;border-bottom:1px solid #8884;padding-bottom:.25rem}
+pre,code{background:#f1f3f5;border-radius:6px;font-size:.9em}code{padding:.1em .35em}pre{padding:.8rem;overflow-x:auto}pre code{padding:0;background:none}
+table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid #d0d5db;padding:.4rem .6rem;text-align:left}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Dokumentasi ModernClothes</h1>
+</header>
+<h1 id="modernclothes">ModernClothes</h1>
+<p>Trendy Fashion for Everyone. Toko fashion frontend-only (React + Vite
++ TypeScript + Tailwind CSS v4) dengan pemesanan melalui WhatsApp. Tanpa
+backend, tanpa login, tanpa payment gateway.</p>
+<h2 id="1-persyaratan">1. Persyaratan</h2>
+<ul>
+<li>Node.js 20 atau lebih baru (disarankan 22) dan npm.</li>
+<li>Di Android: aplikasi Termux (jalankan
+<code>pkg install nodejs</code>), lalu buka folder proyek di Termux.
+Acode dipakai untuk mengedit file.</li>
+</ul>
+<h2 id="2-memasang-dependensi">2. Memasang dependensi</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ModernClothes</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install</span></code></pre></div>
+<p>Perintah ini juga membuat <code>package-lock.json</code> (belum ada
+di paket ini karena dibuat tanpa akses internet). Simpan file tersebut
+ke repositori.</p>
+<p>Periksa instalasi:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> run typecheck</span></code></pre></div>
+<p>Jika tidak ada keluaran error, TypeScript lolos.</p>
+<h2 id="3-menjalankan-development-server">3. Menjalankan development
+server</h2>
+<div class="sourceCode" id="cb3"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> run dev</span></code></pre></div>
+<p>Buka alamat yang ditampilkan (biasanya http://localhost:5173).
+Hentikan server dengan <code>Ctrl + C</code>.</p>
+<h2 id="4-lokasi-penting">4. Lokasi penting</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Keperluan</th>
+<th>Lokasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data produk</td>
+<td><code>src/data/products.json</code></td>
+</tr>
+<tr class="even">
+<td>Pemuat dan validasi data</td>
+<td><code>src/data/products.ts</code>,
+<code>src/lib/validateProducts.ts</code></td>
+</tr>
+<tr class="odd">
+<td>Konfigurasi toko (WhatsApp, sosial, email, koleksi, New
+Arrivals)</td>
+<td><code>src/config/store.ts</code></td>
+</tr>
+<tr class="even">
+<td>Teks brand (About, filosofi, nilai)</td>
+<td><code>src/config/content.ts</code></td>
+</tr>
+<tr class="odd">
+<td>Design tokens (warna, tema)</td>
+<td><code>src/styles/index.css</code></td>
+</tr>
+<tr class="even">
+<td>Logo (terang dan gelap)</td>
+<td><code>public/images/logo/</code></td>
+</tr>
+<tr class="odd">
+<td>Tabel panduan ukuran</td>
+<td><code>src/data/sizeGuide.ts</code></td>
+</tr>
+<tr class="even">
+<td>Halaman</td>
+<td><code>src/pages/</code></td>
+</tr>
+<tr class="odd">
+<td>State global</td>
+<td><code>src/store/</code></td>
+</tr>
+<tr class="even">
+<td>Dokumen desain dan struktur</td>
+<td><code>docs/</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-data-demo-untuk-portofolio">5. Data demo untuk portofolio</h2>
+<ul>
+<li><code>variantInventory</code> pada
+<code>src/data/products.json</code> sudah diisi <strong>data
+demo</strong> (404 kombinasi warna x ukuran, stok 0-25) supaya seluruh
+alur keranjang dan checkout dapat dicoba. <code>prod-36</code> sengaja
+stok 0 untuk menampilkan status &quot;Stok habis&quot;. Field produk lain tidak
+diubah. Untuk toko sungguhan, ganti dengan stok asli.</li>
+<li><code>src/config/store.ts</code> berisi kontak
+<strong>demo</strong>: nomor WhatsApp <code>6281200000000</code>, akun
+<code>@modernclothes.demo</code> (TikTok, Instagram, Facebook), dan
+email <code>hello@modernclothes.example</code>. Ganti dengan milik Anda;
+kosongkan nilai untuk menyembunyikannya.</li>
+<li><code>COLLECTIONS</code> berisi 4 koleksi demo, dan
+<code>src/data/sizeGuide.ts</code> berisi tabel ukuran referensi (cm)
+per kategori. Ganti dengan data asli bila perlu.</li>
+</ul>
+<h2 id="6-mengelola-produk">6. Mengelola produk</h2>
+<ul>
+<li>Edit <code>src/data/products.json</code>. ID harus unik,
+<code>category</code> harus salah satu dari <code>T-Shirts</code>,
+<code>Outerwear</code>, <code>Pants</code>, <code>Footwear</code>.</li>
+<li>Produk yang tidak valid dilewati dan dilaporkan di console browser
+(mode dev).</li>
+<li><strong>Mengisi <code>variantInventory</code></strong> (wajib agar
+produk dapat dipesan). Setiap entri berupa kombinasi warna + ukuran
+dengan stok aktual:</li>
+</ul>
+<div class="sourceCode" id="cb4"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="er">&quot;variantInventory&quot;:</span> <span class="ot">[</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">{</span> <span class="dt">&quot;color&quot;</span><span class="fu">:</span> <span class="st">&quot;Black&quot;</span><span class="fu">,</span> <span class="dt">&quot;size&quot;</span><span class="fu">:</span> <span class="st">&quot;M&quot;</span><span class="fu">,</span> <span class="dt">&quot;stock&quot;</span><span class="fu">:</span> <span class="dv">5</span> <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">{</span> <span class="dt">&quot;color&quot;</span><span class="fu">:</span> <span class="st">&quot;Black&quot;</span><span class="fu">,</span> <span class="dt">&quot;size&quot;</span><span class="fu">:</span> <span class="st">&quot;L&quot;</span><span class="fu">,</span> <span class="dt">&quot;stock&quot;</span><span class="fu">:</span> <span class="dv">0</span> <span class="fu">}</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="ot">]</span></span></code></pre></div>
+<ul>
+<li>Aturan: <code>color</code> dan <code>size</code> harus persis ada di
+<code>colors</code> dan <code>sizes</code> produk itu;
+<code>stock</code> bilangan bulat &gt;= 0; satu kombinasi hanya boleh
+sekali. Kombinasi yang tidak tercatat atau stok 0 dianggap tidak
+tersedia. Stok varian tidak pernah dihitung dari field
+<code>stock</code> produk.</li>
+<li>Ambang &quot;Stok terbatas&quot;: <code>LOW_STOCK_THRESHOLD</code> di
+<code>src/config/store.ts</code>.</li>
+</ul>
+<h2 id="7-konfigurasi-toko-srcconfigstorets">7. Konfigurasi toko
+(<code>src/config/store.ts</code>)</h2>
+<p>Semua nilai kosong disembunyikan dari tampilan publik sampai Anda
+mengisinya.</p>
+<ul>
+<li><code>whatsappNumber</code>: format internasional, hanya angka,
+contoh <code>62812xxxxxxxx</code>. Tanpa ini pemesanan tidak dapat
+dikirim.</li>
+<li><code>social.tiktok / instagram / facebook</code>: URL
+<code>https://...</code> akun aktif.</li>
+<li><code>email</code>: alamat resmi (tampil sebagai
+<code>mailto:</code>).</li>
+<li><code>storeInfo</code>: informasi toko yang sudah dikonfirmasi
+(opsional).</li>
+<li><code>NEW_ARRIVAL_PRODUCT_IDS</code>: daftar ID, contoh
+<code>[&quot;prod-3&quot;, &quot;prod-9&quot;]</code>. Kosong = section disembunyikan.</li>
+<li><code>COLLECTIONS</code>: isi <code>id</code>, <code>title</code>,
+<code>description</code>, <code>heroImage</code> (opsional),
+<code>productIds</code>. Kosong = halaman Collections menampilkan
+&quot;sedang disiapkan&quot;. Saat ini terisi 4 koleksi demo.</li>
+</ul>
+<h2 id="8-production-build">8. Production build</h2>
+<div class="sourceCode" id="cb5"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> run build</span></code></pre></div>
+<p>Hasil ada di folder <code>dist/</code>. Pratinjau lokal:
+<code>npm run preview</code>. Pemeriksaan berhasil: perintah selesai
+tanpa error dan folder <code>dist/</code> berisi <code>index.html</code>
+dan <code>assets/</code>.</p>
+<h2 id="9-deploy-dilakukan-project-owner">9. Deploy (dilakukan Project
+Owner)</h2>
+<p>Cloudflare Pages (gratis): Framework React + Vite, Build command
+<code>npm run build</code>, Output directory <code>dist</code>.
+Cloudflare Pages menangani SPA routing secara otomatis selama tidak ada
+file <code>404.html</code>. Setelah deploy, uji refresh pada
+<code>/shop</code> dan <code>/product/prod-1</code>.</p>
+<h2 id="10-catatan-desain">10. Catatan desain</h2>
+<ul>
+<li>Logo punya dua varian tema dengan bentuk dan proporsi sama:
+<code>modernclothes-logo.png</code> (terang) dan
+<code>modernclothes-logo-dark.png</code> (hanya piksel navy gelap diubah
+menjadi putih lembut agar terbaca di mode gelap). File asli tetap ada
+sebagai <code>ModernClothes.original.png</code>.</li>
+<li>Animasi pembuka tampil setiap halaman dimuat atau di-refresh (tidak
+memakai sessionStorage) dan bisa dilewati lewat tombol Skip Intro;
+dilewati otomatis bila perangkat memakai pengaturan &quot;kurangi
+gerakan&quot;.</li>
+<li>Font (Inter, Cormorant Garamond) dipasang lewat paket
+<code>@fontsource</code> agar tidak ada permintaan ke layanan
+eksternal.</li>
+<li>Gambar produk memakai URL dari <code>products.json</code> tanpa
+diubah.</li>
+</ul>
+<h2 id="11-deploy-ke-github-pages-subfolder-portofolio">11. Deploy ke
+GitHub Pages (subfolder portofolio)</h2>
+<p>Konfigurasi sudah disesuaikan: <code>vite.config.ts</code> memakai
+<code>base: &quot;./&quot;</code>, router memakai <code>HashRouter</code> (alamat
+<code>#/shop</code>, refresh aman tanpa pengaturan server), dan logo
+memakai <code>import.meta.env.BASE_URL</code>. Build dijalankan oleh
+workflow <code>.github/workflows/deploy.yml</code> di root portofolio.
+Konfigurasi yang sama tetap kompatibel dengan Cloudflare Pages.</p>
+</body>
+</html>

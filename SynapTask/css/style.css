@@ -1,0 +1,1183 @@
+/* SynapTask — style.css */
+:root {
+  --bg-main: #0f1115;
+  --bg-sidebar: #14171d;
+  --bg-card: #1a1e26;
+  --bg-input: #12151b;
+  --bg-hover: #232833;
+  --border-color: #272c36;
+  --text-main: #e8eaf0;
+  --text-muted: #8b93a3;
+  --accent: #8b7cf8;
+  --accent-hover: #a094fa;
+  --accent-soft: rgba(139, 124, 248, 0.14);
+  --on-accent: #0f1115;
+  --accent-gradient: linear-gradient(135deg, #8b5cf6, #4f7cf5 55%, #34d8a0);
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --success: #10b981;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lift: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg-main: #f5f6fa;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f5f6fa;
+  --bg-hover: #eef0f6;
+  --border-color: #e3e6ee;
+  --text-main: #1b1f2a;
+  --text-muted: #5d6678;
+  --accent: #5b4bdb;
+  --accent-hover: #4a3ac4;
+  --accent-soft: rgba(91, 75, 219, 0.10);
+  --on-accent: #ffffff;
+  --shadow: 0 1px 2px rgba(20, 25, 40, 0.06);
+  --shadow-lift: 0 8px 24px rgba(20, 25, 40, 0.10);
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+}
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  overflow-x: hidden;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select { font: inherit; }
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.app-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* BRAND */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.brand-mark {
+  height: 36px;
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.brand-name {
+  font-size: 1.25rem;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+.brand-name b { font-weight: 700; }
+.brand-tagline {
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1.35;
+  margin-top: 0.2rem;
+}
+
+/* MOBILE TOP BAR */
+.mobile-top-bar {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: var(--bg-sidebar);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 99;
+}
+.mobile-top-bar .brand-mark { height: 30px; }
+.mobile-top-bar .brand-name { font-size: 1.1rem; }
+.mobile-only { display: none; }
+.desktop-only { display: flex; }
+
+/* SIDEBAR */
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  background-color: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.25rem;
+  transition: transform 0.3s ease;
+  z-index: 101;
+}
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  padding: 0 0.25rem;
+}
+.folder-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+.folder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: background 0.2s, color 0.2s;
+  font-size: 0.9rem;
+  position: relative;
+}
+.folder-item span { min-width: 0; overflow-wrap: anywhere; }
+.folder-item i { width: 1.1rem; margin-right: 0.35rem; text-align: center; }
+.folder-item:hover { background-color: var(--bg-hover); color: var(--text-main); }
+.folder-item.active {
+  background-color: var(--accent-soft);
+  color: var(--text-main);
+  font-weight: 500;
+}
+.folder-item.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 22%;
+  bottom: 22%;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--accent-gradient);
+}
+.folder-item.active i:first-child { color: var(--accent); }
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+.sidebar-link {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.25rem;
+  transition: color 0.2s;
+}
+.sidebar-link:hover { color: var(--text-main); }
+
+/* SIDEBAR OVERLAY */
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+.sidebar-overlay.active { display: block; }
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 2.5rem;
+  overflow-y: auto;
+  max-height: 100vh;
+}
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.header-title h1 {
+  overflow-wrap: anywhere;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+}
+.header-title p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.search-box {
+  position: relative;
+  width: 260px;
+  max-width: 100%;
+}
+.search-box i {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+.search-box input {
+  width: 100%;
+  padding: 0.7rem 1rem 0.7rem 1rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-main);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.search-box input:focus ~ i {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+input::placeholder, textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* TASK FORM */
+.task-form-section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+input[type="text"], input[type="search"], input[type="datetime-local"], select, textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-main);
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus, select:focus, .editor-content:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+textarea { resize: vertical; margin-bottom: 1rem; }
+
+/* Editor Visual ContentEditable */
+.editor-content {
+  width: 100%;
+  min-height: 110px;
+  padding: 0.75rem 1rem;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-main);
+  outline: none;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  overflow-y: auto;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.editor-content:empty:before {
+  content: attr(data-placeholder);
+  color: var(--text-muted);
+  opacity: 0.8;
+  pointer-events: none;
+  display: block;
+}
+.editor-content:has(> br:only-child):before {
+  content: attr(data-placeholder);
+  color: var(--text-muted);
+  opacity: 0.8;
+  pointer-events: none;
+  display: block;
+}
+.task-body:empty { display: none; }
+.editor-content h2, .task-body h2 { font-size: 1.15rem; font-weight: 600; margin: 0.5rem 0 0.25rem; color: var(--text-main); }
+.editor-content h3, .task-body h3 { font-size: 1rem; font-weight: 600; margin: 0.5rem 0 0.25rem; color: var(--text-main); }
+.editor-content ul, .editor-content ol, .task-body ul, .task-body ol { padding-left: 1.4rem; margin: 0.25rem 0; }
+.format-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+.format-toolbar button {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  min-width: 2.25rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s, border-color 0.2s;
+}
+.format-toolbar button:hover { background-color: var(--bg-hover); border-color: var(--accent); }
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--on-accent);
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-primary:hover { background-color: var(--accent-hover); }
+
+/* TASK LIST */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.list-header h2 { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; }
+.list-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.filter-tabs {
+  display: flex;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.25rem;
+  gap: 0.25rem;
+}
+.filter-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.filter-btn:hover { color: var(--text-main); }
+.filter-btn.active {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.sort-select {
+  width: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.btn-secondary-sm {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-secondary-sm:hover { border-color: var(--accent); color: var(--text-main); }
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 1.25rem;
+  animation: folderSlideFade 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes folderSlideFade {
+  0% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.task-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.task-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-lift);
+}
+.task-card.overdue { border-color: var(--danger); }
+.task-card.almost-due { border-color: var(--warning); }
+.task-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.task-badge {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.2rem 0.65rem;
+  border-radius: 20px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.task-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.task-body {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  word-break: break-word;
+}
+.task-card.completed .task-title,
+.task-card.completed .task-body {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+.task-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border-color);
+  padding-top: 0.9rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.task-card.overdue .task-footer-row { color: var(--danger); }
+.task-card.almost-due .task-footer-row { color: var(--warning); }
+.task-actions { display: flex; gap: 0.25rem; }
+
+/* BUTTONS & ICONS */
+.icon-btn, .icon-btn-sm {
+  background: none;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.icon-btn:not(.desktop-only):not(.mobile-only) { display: inline-flex; }
+.icon-btn:hover { background-color: var(--bg-hover); color: var(--accent); }
+.icon-btn-sm {
+  font-size: 0.8rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+.icon-btn-sm:hover { border-color: var(--accent); color: var(--text-main); }
+.folder-item .icon-btn-sm { border-color: transparent; }
+
+/* THEME SWITCH — tombol yang sama, ikon JS disembunyikan, tampil sebagai toggle */
+.icon-btn.theme-switch {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  flex-shrink: 0;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-input);
+  transition: background 0.25s, border-color 0.25s;
+}
+.icon-btn.theme-switch:hover { background-color: var(--bg-input); border-color: var(--accent); }
+.theme-switch i { display: none; }
+.theme-switch::after {
+  content: "\f185";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 11px;
+  line-height: 1;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+[data-theme="dark"] .theme-switch::after { content: "\f186"; transform: translateX(24px); }
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+.modal-overlay.hidden { display: none; }
+#confirmModal { z-index: 1100; }
+.modal-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+  box-shadow: var(--shadow-lift);
+}
+.modal-card.wide { max-width: 600px; text-align: left; }
+.modal-icon { font-size: 2.25rem; color: var(--warning); margin-bottom: 1rem; }
+.modal-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; }
+.modal-card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-secondary:hover { background-color: var(--bg-hover); }
+.btn-danger {
+  background-color: var(--danger);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+.btn-danger:hover { filter: brightness(1.1); }
+.trash-list {
+  max-height: 300px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.trash-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+.modal-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* MODAL TAMBAH FOLDER */
+.modal-card.form { max-width: 420px; text-align: left; }
+.modal-card.form .modal-header-flex { align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem; }
+.modal-card.form .modal-header-flex p { margin: 0.25rem 0 0; font-size: 0.9rem; }
+.modal-card.form .icon-btn { flex-shrink: 0; margin: -0.5rem -0.5rem 0 0; }
+.field label { display: block; font-size: 0.85rem; font-weight: 500; margin-bottom: 0.5rem; }
+#folderNameInput { font-size: 1rem; }
+.field input.input-error,
+.field input.input-error:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}
+.modal-card .field-error { color: var(--danger); font-size: 0.85rem; margin: 0.5rem 0 0; }
+.modal-card.form .modal-actions { margin-top: 1.5rem; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .mobile-top-bar { display: flex; }
+  .app-container { padding-top: 60px; }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    height: 100dvh;
+    max-width: 85vw;
+    transform: translateX(-100%);
+    box-shadow: 5px 0 25px rgba(0, 0, 0, 0.5);
+  }
+  .sidebar.active { transform: translateX(0); }
+  .mobile-only { display: flex; }
+  .desktop-only { display: none; }
+  .form-row { grid-template-columns: 1fr; }
+  .main-content { padding: 1.5rem 1rem; max-height: none; }
+  .search-box { width: 100%; }
+  .task-form-section { padding: 1.25rem 1rem; }
+  .format-toolbar button { min-height: 40px; }
+  .btn-primary { width: 100%; min-height: 44px; }
+  .folder-item { padding: 0.8rem 0.9rem; }
+}
+@media (max-width: 600px) {
+  #folderModal { align-items: flex-start; padding-top: 10vh; }
+  .modal-card.form .modal-actions > button { flex: 1; min-height: 44px; }
+  .list-controls { width: 100%; justify-content: space-between; }
+  .filter-tabs { width: 100%; }
+  .filter-btn { flex: 1; }
+  .sort-select, .btn-secondary-sm { flex: 1; justify-content: center; }
+  .modal-card { padding: 1.5rem; }
+  .modal-actions { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+
+/* ===== Input Tenggat: label + placeholder ===== */
+/* Tempel di AKHIR style.css (setelah semua media query). */
+
+/* Kolom tenggat punya label di atasnya: sejajarkan dasar baris, lalu samakan tinggi ketiga kontrol
+   (tampilan awal: judul, tenggat, folder setinggi sama) */
+.form-row { align-items: end; }
+.form-row input,
+.form-row select { min-height: 3.1rem; }
+
+.date-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+.field-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.date-input-wrap { position: relative; }
+
+/* Teks pengganti placeholder (tidak menangkap klik, klik tetap ke input) */
+.date-placeholder {
+  display: none;
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: calc(100% - 3rem);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* Overlay hanya di browser Chromium/Safari. Firefox tetap memakai tampilan bawaan + label. */
+@supports selector(::-webkit-datetime-edit) {
+  /* Kosong & tidak sedang fokus: sembunyikan "dd/mm/yyyy, --:--" bawaan, tampilkan teks pengganti */
+  #taskDeadlineInput:invalid:not(:focus)::-webkit-datetime-edit { opacity: 0; }
+  #taskDeadlineInput:invalid:not(:focus) + .date-placeholder { display: block; }
+}
+
+
+/* =====================================================================
+   SynapTask — Theme Experience (Batch 1)
+   Dark  : Neon Glow  (cahaya violet terkontrol)
+   Light : Soft Paper (bayangan berlapis, isian pastel, garis bawah)
+   Tempel di AKHIR style.css (setelah date-field.css bila dipakai).
+   Hanya CSS: tidak mengubah ukuran/layout, hanya transform, shadow, warna.
+   ===================================================================== */
+
+[data-theme="dark"]  { --glow: 139, 124, 248; }
+[data-theme="light"] { --ink: 20, 25, 40; --accent-rgb: 91, 75, 219; }
+
+
+/* =====================================================================
+   DARK — NEON GLOW
+   ===================================================================== */
+
+/* Transisi (hanya properti non-layout) */
+[data-theme="dark"] .task-card {
+  transition: transform .25s cubic-bezier(.2, .8, .2, 1), border-color .25s, box-shadow .3s;
+}
+[data-theme="dark"] .btn-primary {
+  transition: background-color .2s, box-shadow .25s, transform .12s;
+}
+[data-theme="dark"] .btn-secondary,
+[data-theme="dark"] .btn-secondary-sm,
+[data-theme="dark"] .format-toolbar button,
+[data-theme="dark"] .icon-btn-sm,
+[data-theme="dark"] .btn-danger {
+  transition: background-color .2s, border-color .2s, color .2s, box-shadow .25s, transform .12s, filter .2s;
+}
+[data-theme="dark"] .icon-btn:not(.theme-switch) { transition: background-color .2s, color .2s, transform .12s; }
+[data-theme="dark"] .icon-btn i,
+[data-theme="dark"] .icon-btn-sm i { transition: transform .2s, text-shadow .2s; }
+[data-theme="dark"] .folder-item { transition: background-color .2s, color .2s, box-shadow .25s; }
+[data-theme="dark"] .sidebar-link { transition: color .2s, text-shadow .25s; }
+
+/* Folder aktif: penekanan jelas (hover < aktif) */
+[data-theme="dark"] .folder-item.active {
+  box-shadow: inset 0 0 0 1px rgba(var(--glow), .35), 0 0 16px rgba(var(--glow), .14);
+}
+[data-theme="dark"] .folder-item.active::before { box-shadow: 0 0 8px rgba(var(--glow), .8); }
+
+/* Fokus input: cincin cahaya */
+[data-theme="dark"] input:focus:not(.input-error),
+[data-theme="dark"] select:focus,
+[data-theme="dark"] .editor-content:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(var(--glow), .22), 0 0 16px rgba(var(--glow), .30);
+}
+
+/* Umpan balik tekan (juga untuk layar sentuh) */
+[data-theme="dark"] .btn-primary:active,
+[data-theme="dark"] .btn-secondary:active,
+[data-theme="dark"] .btn-secondary-sm:active,
+[data-theme="dark"] .btn-danger:active,
+[data-theme="dark"] .icon-btn:not(.theme-switch):active,
+[data-theme="dark"] .icon-btn-sm:active,
+[data-theme="dark"] .format-toolbar button:active { transform: scale(.96); }
+[data-theme="dark"] .btn-primary:active { box-shadow: 0 0 6px rgba(var(--glow), .45); }
+
+/* Hover hanya di perangkat yang benar-benar punya hover (tidak "menempel" di layar sentuh) */
+@media (hover: hover) {
+  [data-theme="dark"] .task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 0 1px rgba(var(--glow), .35), 0 10px 28px rgba(var(--glow), .18), 0 2px 6px rgba(0, 0, 0, .4);
+  }
+  /* Kartu bertanda tenggat mempertahankan warna statusnya */
+  [data-theme="dark"] .task-card.overdue:hover {
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, .35), 0 10px 28px rgba(239, 68, 68, .18), 0 2px 6px rgba(0, 0, 0, .4);
+  }
+  [data-theme="dark"] .task-card.almost-due:hover {
+    box-shadow: 0 0 0 1px rgba(245, 158, 11, .35), 0 10px 28px rgba(245, 158, 11, .16), 0 2px 6px rgba(0, 0, 0, .4);
+  }
+
+  [data-theme="dark"] .btn-primary:hover {
+    box-shadow: 0 0 0 1px rgba(var(--glow), .55), 0 0 18px rgba(var(--glow), .50);
+  }
+  [data-theme="dark"] .btn-secondary:hover,
+  [data-theme="dark"] .btn-secondary-sm:hover,
+  [data-theme="dark"] .format-toolbar button:hover,
+  [data-theme="dark"] .icon-btn-sm:hover { box-shadow: 0 0 12px rgba(var(--glow), .28); }
+  [data-theme="dark"] .btn-danger:hover { box-shadow: 0 0 16px rgba(239, 68, 68, .45); }
+
+  [data-theme="dark"] .icon-btn:not(.theme-switch):hover i,
+  [data-theme="dark"] .icon-btn-sm:hover i {
+    transform: scale(1.12);
+    text-shadow: 0 0 8px rgba(var(--glow), .6);
+  }
+
+  [data-theme="dark"] .folder-item:not(.active):hover {
+    background-color: rgba(var(--glow), .10);
+    box-shadow: inset 0 0 0 1px rgba(var(--glow), .22);
+    color: var(--text-main);
+  }
+  [data-theme="dark"] .sidebar-link:hover { color: var(--accent-hover); text-shadow: 0 0 10px rgba(var(--glow), .5); }
+  [data-theme="dark"] .filter-btn:not(.active):hover { background-color: rgba(var(--glow), .10); }
+}
+
+
+/* =====================================================================
+   LIGHT — SOFT PAPER
+   ===================================================================== */
+
+/* Transisi */
+[data-theme="light"] .task-card {
+  transition: transform .25s ease, box-shadow .3s ease, background-color .25s, border-color .25s;
+}
+[data-theme="light"] .btn-primary {
+  background-image: linear-gradient(var(--accent-hover), var(--accent-hover));
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  transition: background-size .3s ease, transform .12s, box-shadow .2s;
+}
+[data-theme="light"] .btn-secondary,
+[data-theme="light"] .btn-secondary-sm,
+[data-theme="light"] .format-toolbar button,
+[data-theme="light"] .icon-btn-sm {
+  transition: background-color .25s ease, border-color .25s ease, color .25s ease, transform .12s;
+}
+[data-theme="light"] .icon-btn:not(.theme-switch) { transition: background-color .25s ease, color .25s ease, transform .12s; }
+[data-theme="light"] .btn-danger { transition: background-color .25s ease, transform .12s, box-shadow .2s; }
+[data-theme="light"] .folder-item { transition: background-color .25s ease, color .25s ease, box-shadow .25s ease; }
+[data-theme="light"] .sidebar-link { transition: background-color .25s ease, color .25s ease; }
+[data-theme="light"] .filter-btn { transition: background-color .25s ease, color .25s ease; }
+
+/* Folder aktif: tetap mudah dikenali, tanpa mencolok */
+[data-theme="light"] .folder-item.active { box-shadow: inset 0 0 0 1px rgba(var(--accent-rgb), .14); }
+
+/* Fokus input: border bersih + garis bawah yang meluas */
+[data-theme="light"] input[type="text"],
+[data-theme="light"] input[type="search"],
+[data-theme="light"] input[type="datetime-local"],
+[data-theme="light"] select,
+[data-theme="light"] .editor-content {
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0% 2px;
+  transition: border-color .2s, box-shadow .2s, background-size .3s ease;
+}
+[data-theme="light"] input[type="text"]:focus:not(.input-error),
+[data-theme="light"] input[type="search"]:focus,
+[data-theme="light"] input[type="datetime-local"]:focus,
+[data-theme="light"] select:focus,
+[data-theme="light"] .editor-content:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  background-size: 100% 2px;
+}
+
+/* Umpan balik tekan: terasa sedikit ditekan, tanpa glow */
+[data-theme="light"] .btn-primary:active,
+[data-theme="light"] .btn-danger:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, .18);
+}
+[data-theme="light"] .btn-secondary:active,
+[data-theme="light"] .btn-secondary-sm:active,
+[data-theme="light"] .format-toolbar button:active,
+[data-theme="light"] .icon-btn-sm:active,
+[data-theme="light"] .icon-btn:not(.theme-switch):active {
+  transform: translateY(1px);
+  background-color: rgba(var(--accent-rgb), .18);
+}
+
+@media (hover: hover) {
+  /* Kartu: bayangan lembut berlapis, permukaan sedikit menghangat */
+  [data-theme="light"] .task-card:hover {
+    transform: translateY(-2px);
+    background-color: #fffdf8;
+    box-shadow: 0 1px 2px rgba(var(--ink), .04), 0 4px 8px rgba(var(--ink), .05), 0 12px 24px rgba(var(--ink), .07);
+  }
+  /* Bingkai netral (bukan violet dominan); kartu bertanda tenggat tetap memakai warna statusnya */
+  [data-theme="light"] .task-card:not(.overdue):not(.almost-due):not(.approaching):hover { border-color: rgba(var(--ink), .16); }
+
+  /* Tombol utama: isian menyapu dari kiri */
+  [data-theme="light"] .btn-primary:hover {
+    background-color: var(--accent);
+    background-size: 100% 100%;
+  }
+  /* Tombol sekunder & ikon: isian pastel */
+  [data-theme="light"] .btn-secondary:hover,
+  [data-theme="light"] .btn-secondary-sm:hover,
+  [data-theme="light"] .format-toolbar button:hover,
+  [data-theme="light"] .icon-btn-sm:hover {
+    background-color: var(--accent-soft);
+    border-color: rgba(var(--accent-rgb), .35);
+    color: var(--accent);
+  }
+  [data-theme="light"] .icon-btn:not(.theme-switch):hover { background-color: var(--accent-soft); color: var(--accent); }
+  [data-theme="light"] .btn-danger:hover { filter: none; background-color: #dc2626; }
+
+  /* Folder & navigasi: perubahan permukaan yang lembut */
+  [data-theme="light"] .folder-item:not(.active):hover { background-color: rgba(var(--ink), .045); color: var(--text-main); }
+  [data-theme="light"] .sidebar-link:hover { background-color: var(--bg-hover); border-radius: 8px; color: var(--text-main); }
+  [data-theme="light"] .filter-btn:not(.active):hover { background-color: rgba(var(--ink), .05); }
+}
+
+
+/* =====================================================================
+   Gerak berkurang: tanpa perpindahan/penskalaan (transisi sudah dimatikan
+   oleh aturan prefers-reduced-motion yang ada di style.css)
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .task-card:hover,
+  .btn-primary:active, .btn-secondary:active, .btn-secondary-sm:active, .btn-danger:active,
+  .icon-btn:active, .icon-btn-sm:active, .format-toolbar button:active,
+  .icon-btn:hover i, .icon-btn-sm:hover i { transform: none !important; }
+}
+
+
+/* =====================================================================
+   SynapTask — Opening Animation: Sequential Text Reveal
+   Hanya CSS (tanpa JS untuk animasinya). Berjalan sekali saat halaman dimuat.
+   Timeline (~1,35 dtk):
+     0.15–0.87s  huruf muncul berurutan (40ms antar huruf)
+     0.80–1.15s  aksen pada "Synap" (Dark: glow violet tipis, Light: garis aksen)
+     1.00–1.40s  konten aplikasi naik halus
+     1.05–1.35s  overlay memudar
+   Tempel di AKHIR style.css (setelah blok theme-effects).
+   ===================================================================== */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;                 /* di atas modal (1000/1100) hanya selama intro */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-main);
+  pointer-events: none;          /* tidak pernah menghalangi klik/scroll/keyboard */
+  animation: introOut .3s ease 1.05s forwards;
+}
+
+.intro img {
+  height: 36px;
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+}
+
+.intro-word {
+  position: relative;
+  display: flex;
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  color: var(--text-main);
+  user-select: none;
+}
+.intro-char { display: inline-block; opacity: 0; }
+.intro-accent { font-weight: 700; }
+
+@keyframes introOut { to { opacity: 0; visibility: hidden; } }
+
+/* Konten aplikasi: naik ringan saat overlay memudar (hanya .main-content; tanpa transform di
+   .app-container/sidebar agar elemen fixed tidak berubah acuan) */
+.main-content { animation: introMainIn .4s cubic-bezier(.2, .8, .2, 1) 1s backwards; }
+@keyframes introMainIn { from { transform: translateY(10px); } }
+
+
+/* ---------- DARK — Digital Identity ---------- */
+[data-theme="dark"] .intro-char {
+  animation: introCharDark .4s cubic-bezier(.2, .8, .2, 1) calc(.15s + var(--i) * 40ms) both;
+}
+[data-theme="dark"] .intro-accent {
+  animation:
+    introCharDark .4s cubic-bezier(.2, .8, .2, 1) calc(.15s + var(--i) * 40ms) both,
+    introAccentDark .35s ease .8s both;
+}
+@keyframes introCharDark {
+  from { opacity: 0; transform: translateY(.35em); filter: blur(6px); }
+  to   { opacity: 1; transform: translateY(0);     filter: blur(0); }
+}
+@keyframes introAccentDark {
+  0%   { color: var(--text-main); text-shadow: 0 0 0 rgba(139, 124, 248, 0); }
+  55%  { text-shadow: 0 0 18px rgba(139, 124, 248, .55); }
+  100% { color: var(--accent);    text-shadow: 0 0 10px rgba(139, 124, 248, .25); }
+}
+
+
+/* ---------- LIGHT — Clean Reveal (tanpa blur dan tanpa glow) ---------- */
+[data-theme="light"] .intro-char {
+  animation: introCharLight .4s cubic-bezier(.22, .7, .25, 1) calc(.15s + var(--i) * 40ms) both;
+}
+[data-theme="light"] .intro-accent {
+  animation:
+    introCharLight .4s cubic-bezier(.22, .7, .25, 1) calc(.15s + var(--i) * 40ms) both,
+    introAccentLight .35s ease .8s both;
+}
+@keyframes introCharLight {
+  from { opacity: 0; transform: translateY(.25em); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes introAccentLight {
+  from { color: var(--text-main); }
+  to   { color: var(--accent); }
+}
+[data-theme="light"] .intro-word::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -.3em;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: introLine .35s cubic-bezier(.22, .7, .25, 1) .8s both;
+}
+@keyframes introLine { to { transform: scaleX(1); } }
+
+
+/* ---------- Gerak berkurang: tanpa intro, aplikasi tampil langsung ---------- */
+/* (aturan prefers-reduced-motion di atas mematikan animasi; overlay harus disembunyikan
+   eksplisit, kalau tidak ia tetap menutupi aplikasi) */
+@media (prefers-reduced-motion: reduce) {
+  .intro { display: none !important; }
+}
+
+
+/* =====================================================================
+   SynapTask — Deadline Reminder (Batch 2)
+   - Tingkat H-2 ("2 HARI LAGI") pada kartu
+   - Toast ringkasan tenggat di dalam aplikasi
+   Tempel di AKHIR style.css (setelah blok intro).
+   Hierarki warna: normal < H-2 biru lembut < H-1 kuning/oranye < terlewat merah
+   ===================================================================== */
+
+[data-theme="dark"]  { --approach: 96, 165, 250; }
+[data-theme="light"] { --approach: 37, 99, 235; }
+
+/* ---------- Kartu H-2 (24–48 jam lagi): lembut, tidak mengalahkan konten utama ---------- */
+.task-card.approaching { border-color: rgba(var(--approach), .55); }
+.task-card.approaching .task-footer-row { color: rgb(var(--approach)); }
+
+@media (hover: hover) {
+  /* Kartu H-2 mempertahankan warna statusnya saat hover (seperti H-1 dan terlewat) */
+  [data-theme="dark"] .task-card.approaching:hover {
+    box-shadow: 0 0 0 1px rgba(var(--approach), .35), 0 10px 28px rgba(var(--approach), .16), 0 2px 6px rgba(0, 0, 0, .4);
+  }
+}
+
+
+/* ---------- Toast ---------- */
+.toast-region {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 900;                       /* di bawah modal (1000/1100): tidak menutupi dialog */
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  width: min(360px, calc(100vw - 2rem));
+  pointer-events: none;               /* area kosong tidak menangkap klik */
+}
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: .875rem .875rem .875rem 1rem;
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lift);
+  animation: toastIn .3s cubic-bezier(.2, .8, .2, 1) both;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.toast.leaving { opacity: 0; transform: translateY(8px); }
+.toast-icon {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.toast-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .125rem; font-size: .8125rem; color: var(--text-muted); }
+.toast-body strong { font-size: .9375rem; font-weight: 600; color: var(--text-main); }
+.toast-detail { color: var(--text-main); }
+.toast-close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  padding: .25rem;
+  border-radius: 6px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.toast-close:hover { color: var(--text-main); }
+@keyframes toastIn { from { opacity: 0; transform: translateY(12px); } }
+
+/* Karakter per tema (selaras Batch 1) */
+[data-theme="dark"] .toast {
+  border-color: rgba(var(--glow), .30);
+  box-shadow: 0 0 0 1px rgba(var(--glow), .12), 0 10px 28px rgba(0, 0, 0, .45), 0 0 20px rgba(var(--glow), .12);
+}
+[data-theme="light"] .toast {
+  box-shadow: 0 1px 2px rgba(var(--ink), .04), 0 4px 8px rgba(var(--ink), .05), 0 12px 24px rgba(var(--ink), .08);
+}
+
+@media (max-width: 768px) {
+  .toast-region {
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+}

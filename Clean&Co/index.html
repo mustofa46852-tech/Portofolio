@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clean&Co - Layanan pembersihan profesional untuk mobil (auto detailing) dan rumah (home cleaning) dengan kalkulator harga interaktif dan promo menarik.">
+    <title>Clean&Co — Professional Car Wash & Home Cleaning Service</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <div class="brand-wrapper">
+                <img src="https://i.supaimg.com/eb204a3d-25d1-42a7-ba56-d529b94172ca/a77b2a2d-0df9-484f-bd46-dc2f38024f50.png" alt="Logo Clean&Co" class="brand-logo-img">
+                <a href="#" class="logo-brand">
+                    <i class="fas fa-sparkles"></i> Clean&Co
+                </a>
+            </div>
+
+            <!-- NAVIGASI UTAMA -->
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#calculator">Kalkulator Harga</a></li>
+                    <li><a href="#promo">Promo Spesial</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#operational">Informasi</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <!-- NAV ACTIONS: SWITCH TEMA & TOMBOL HAMBURGER -->
+            <div class="nav-actions">
+                <!-- Toggle Tema Modern (Geser) -->
+                <label class="theme-switch" aria-label="Ganti Tema">
+                    <input type="checkbox" id="themeCheckbox">
+                    <span class="slider">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </span>
+                </label>
+
+                <!-- Tombol Hamburger Mobile -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Professional Car & Home Cleaning Service</span>
+                    <h1>Solusi Kebersihan Menyeluruh untuk Kendaraan dan Hunian Anda</h1>
+                    <p>Clean&Co hadir memberikan layanan perawatan mobil premium (Auto Detailing) serta pembersihan mendalam rumah dan hunian (Home Cleaning) dengan standar higienis tertinggi.</p>
+                    <div class="hero-actions">
+                        <a href="#calculator" class="btn btn-primary">Hitung Biaya Layanan</a>
+                        <a href="#promo" class="btn btn-outline">Lihat Promo Spesial</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN PROMO BANNER -->
+        <section id="promo" class="section promo-banner-section">
+            <div class="container">
+                <div class="promo-card card">
+                    <div class="promo-info">
+                        <span class="badge-tag">Penawaran Terbatas</span>
+                        <h2>Diskon 30% Layanan Pertama & Paket Combo Kebersihan</h2>
+                        <p>Nikmati potongan harga spesial untuk kunjungan atau pemesanan pertama Anda, baik untuk perawatan kendaraan maupun pembersihan rumah.</p>
+                        
+                        <!-- Countdown Timer -->
+                        <div class="countdown-timer" id="countdownTimer">
+                            <div class="time-box">
+                                <span id="days">00</span>
+                                <small>Hari</small>
+                            </div>
+                            <span class="time-colon">:</span>
+                            <div class="time-box">
+                                <span id="hours">00</span>
+                                <small>Jam</small>
+                            </div>
+                            <span class="time-colon">:</span>
+                            <div class="time-box">
+                                <span id="minutes">00</span>
+                                <small>Menit</small>
+                            </div>
+                            <span class="time-colon">:</span>
+                            <div class="time-box">
+                                <span id="seconds">00</span>
+                                <small>Detik</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="promo-action">
+                        <form id="voucherForm" class="voucher-form">
+                            <h3>Klaim Voucer Diskon 30%</h3>
+                            <div class="form-group">
+                                <input type="text" id="voucherName" placeholder="Nama Lengkap" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="voucherPhone" placeholder="Nomor WhatsApp" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Klaim Voucer Sekarang</button>
+                            <small id="voucherMsg" class="voucher-msg"></small>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICE CALCULATOR SECTION -->
+        <section id="calculator" class="section calc-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Kalkulator Harga Interaktif</h2>
+                    <p>Pilih kategori layanan, ukuran, serta tambahan opsi untuk melihat estimasi biaya secara instan.</p>
+                </div>
+                
+                <div class="calc-wrapper card">
+                    <div class="calc-form">
+                        <!-- Step 1: Vehicle Size -->
+                        <div class="calc-group">
+                            <h3>1. Pilih Ukuran Kendaraan</h3>
+                            <div class="options-grid" id="sizeOptions">
+                                <label class="option-card active">
+                                    <input type="radio" name="carSize" value="small" data-price="50000" checked>
+                                    <i class="fas fa-car-side"></i>
+                                    <span>Kecil / City Car</span>
+                                    <small>Brio, Agya, Jazz, dll</small>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="carSize" value="medium" data-price="75000">
+                                    <i class="fas fa-car"></i>
+                                    <span>Sedan / Medium SUV</span>
+                                    <small>Civic, Avanza, Xpander</small>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="carSize" value="large" data-price="100000">
+                                    <i class="fas fa-shuttle-van"></i>
+                                    <span>Besar / SUV / Luxury</span>
+                                    <small>Pajero, Fortuner, Alphard</small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Service Type -->
+                        <div class="calc-group">
+                            <h3>2. Pilih Jenis Layanan</h3>
+                            <div class="options-grid" id="serviceOptions">
+                                <label class="option-card active">
+                                    <input type="radio" name="serviceType" value="wash" data-price="0" checked>
+                                    <i class="fas fa-water"></i>
+                                    <span>Cuci Mobil Regular + Wax</span>
+                                    <small>Pencucian eksterior & vacum interior</small>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="serviceType" value="detailing" data-price="250000">
+                                    <i class="fas fa-magic"></i>
+                                    <span>Full Auto Detailing</span>
+                                    <small>Poles body, cleaning interior & mesin</small>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="serviceType" value="homeclean" data-price="300000">
+                                    <i class="fas fa-home"></i>
+                                    <span>Home Deep Cleaning</span>
+                                    <small>Pembersihan menyeluruh sudut rumah</small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Add-ons -->
+                        <div class="calc-group">
+                            <h3>3. Tambahan Opsional (Add-ons)</h3>
+                            <div class="addons-grid">
+                                <label class="addon-checkbox">
+                                    <input type="checkbox" name="addon" value="50000" data-name="Pembersihan Jamur Kaca Mobil">
+                                    <span>Pembersihan Jamur Kaca Mobil (+Rp 50.000)</span>
+                                </label>
+                                <label class="addon-checkbox">
+                                    <input type="checkbox" name="addon" value="75000" data-name="Fogging Antibakteri Ruangan/Mobil">
+                                    <span>Fogging Antibakteri Ruangan/Mobil (+Rp 75.000)</span>
+                                </label>
+                                <label class="addon-checkbox">
+                                    <input type="checkbox" name="addon" value="100000" data-name="Cuci Sofa / Kasur Rumah">
+                                    <span>Cuci Sofa / Kasur Rumah (+Rp 100.000)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calculation Summary Panel -->
+                    <div class="calc-summary">
+                        <h3>Ringkasan Biaya</h3>
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span id="sumSizeLabel">Kendaraan (Kecil)</span>
+                                <span id="sumSizePrice">Rp 50.000</span>
+                            </div>
+                            <div class="summary-row">
+                                <span id="sumServiceLabel">Layanan (Cuci Regular)</span>
+                                <span id="sumServicePrice">Rp 0</span>
+                            </div>
+                            <div class="summary-row" id="sumAddonRow" style="display: none;">
+                                <span id="sumAddonLabel">Add-ons Tambahan</span>
+                                <span id="sumAddonPrice">Rp 0</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-total">
+                                <span>Total Estimasi</span>
+                                <strong id="sumTotalPrice">Rp 50.000</strong>
+                            </div>
+                        </div>
+                        <button id="bookNowBtn" class="btn btn-primary btn-block">Pesan Jadwal via WhatsApp</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES OVERVIEW -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Layanan Unggulan Kami</h2>
+                    <p>Solusi terpadu perawatan kendaraan dan hunian dengan standar profesional.</p>
+                </div>
+                <div class="grid-container services-grid">
+                    <div class="card service-card">
+                        <i class="fas fa-car service-icon"></i>
+                        <h3>Auto Detailing & Coating</h3>
+                        <p>Perawatan bodi mobil menyeluruh, nano ceramic coating, dan pembersihan ruang mesin agar kembali berkilau seperti baru.</p>
+                    </div>
+                    <div class="card service-card">
+                        <i class="fas fa-house-chimney service-icon"></i>
+                        <h3>Home Deep Cleaning</h3>
+                        <p>Pembersihan total area rumah mulai dari debu membandel di sudut ruangan, pembersihan kamar mandi, hingga sanitasi menyeluruh.</p>
+                    </div>
+                    <div class="card service-card">
+                        <i class="fas fa-couch service-icon"></i>
+                        <h3>Sofa & Mattress Cleaning</h3>
+                        <p>Jasa cuci khusus jok mobil, sofa, spring bed, dan karpet untuk membasmi tungau, noda, serta mengembalikan kesegaran kain.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMASI OPERASIONAL & LOKASI -->
+        <section id="operational" class="info-section">
+            <div class="container info-grid">
+                <div class="info-box card">
+                    <i class="fas fa-clock info-icon"></i>
+                    <h3>Jam Operasional</h3>
+                    <p>Buka Setiap Hari</p>
+                    <p class="highlight-text">08.00 - 18.00 WIB</p>
+                </div>
+                <div class="info-box card">
+                    <i class="fas fa-map-marker-alt info-icon"></i>
+                    <h3>Lokasi Workshop & Layanan</h3>
+                    <p>Jl. Raya Sukabumi No. 128</p>
+                    <p class="highlight-text">Area Cibitung, Sukabumi</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                Clean&Co
+            </div>
+            <p>Kilau Sempurna untuk Kendaraan dan Hunian Anda.</p>
+            
+            <div class="footer-contacts">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">  
+                    <i class="fab fa-instagram"></i>  
+                    @CleanCo.official  
+                </a>  
+
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">  
+                    <i class="fab fa-whatsapp"></i>  
+                    +62 812-3456-7890  
+                </a>  
+
+                <a href="#operational">  
+                    <i class="fas fa-map-marker-alt"></i>  
+                    Jl. Raya Sukabumi No. 128 
+                </a>  
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Clean&Co. Hak cipta dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

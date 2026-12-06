@@ -1,0 +1,2915 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Essential Oversized Heavyweight T-Shirt",
+    "category": "T-Shirts",
+    "brand": "ModernClothes Studio",
+    "price": 149000,
+    "originalPrice": 199000,
+    "description": "Crafted from premium 240gsm combed cotton for an effortless drape and ultimate everyday comfort. Designed with a relaxed dropped-shoulder silhouette that embodies contemporary minimalist aesthetics.",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "White",
+      "Sage Green",
+      "Charcoal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 25,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 17
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 23
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 16
+      },
+      {
+        "color": "Sage Green",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "Sage Green",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Sage Green",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "color": "Sage Green",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "color": "Charcoal",
+        "size": "S",
+        "stock": 22
+      },
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "stock": 24
+      },
+      {
+        "color": "Charcoal",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "Charcoal",
+        "size": "XL",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "id": "prod-2",
+    "name": "Minimalist Tailored Wool Trench Coat",
+    "category": "Outerwear",
+    "brand": "Atelier Noir",
+    "price": 899000,
+    "originalPrice": 1150000,
+    "description": "An architectural outerwear piece featuring clean lines, concealed button placket, and structured shoulders. Expertly tailored for sophisticated layering during transitional seasons.",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Camel",
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Camel",
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "color": "Camel",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Camel",
+        "size": "XL",
+        "stock": 18
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 24
+      }
+    ]
+  },
+  {
+    "id": "prod-3",
+    "name": "Relaxed Pleated Wide-Leg Trousers",
+    "category": "Pants",
+    "brand": "ModernClothes Studio",
+    "price": 389000,
+    "originalPrice": null,
+    "description": "Fluid wide-leg trousers designed with front double pleats and a comfortable mid-rise waistband. Offers an impeccable drape that transitions seamlessly from day to evening wear.",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Beige",
+      "Slate Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "color": "Beige",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "color": "Beige",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "color": "Slate Grey",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "color": "Slate Grey",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Slate Grey",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "color": "Slate Grey",
+        "size": "XL",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "prod-4",
+    "name": "Retro Court Leather Sneakers",
+    "category": "Footwear",
+    "brand": "Vanguard",
+    "price": 649000,
+    "originalPrice": 799000,
+    "description": "Clean vintage-inspired low-top sneakers crafted from supple matte leather with tonal stitching and cushioned insoles. The ultimate versatile staple for modern footwear rotation.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White",
+      "Off-White/Green",
+      "Black"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 20,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "White",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "color": "White",
+        "size": "41",
+        "stock": 21
+      },
+      {
+        "color": "White",
+        "size": "42",
+        "stock": 12
+      },
+      {
+        "color": "White",
+        "size": "43",
+        "stock": 11
+      },
+      {
+        "color": "White",
+        "size": "44",
+        "stock": 18
+      },
+      {
+        "color": "Off-White/Green",
+        "size": "40",
+        "stock": 1
+      },
+      {
+        "color": "Off-White/Green",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "color": "Off-White/Green",
+        "size": "42",
+        "stock": 12
+      },
+      {
+        "color": "Off-White/Green",
+        "size": "43",
+        "stock": 20
+      },
+      {
+        "color": "Off-White/Green",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "44",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "prod-5",
+    "name": "Structured Cotton Poplin Overshirt",
+    "category": "Outerwear",
+    "brand": "Atelier Noir",
+    "price": 429000,
+    "originalPrice": 499000,
+    "description": "A versatile transitional piece made from dense organic cotton poplin. Can be worn buttoned up as a shirt or layered over basic tees as a lightweight jacket.",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Olive",
+      "Black",
+      "Stone"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 15,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Olive",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "color": "Olive",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Olive",
+        "size": "L",
+        "stock": 20
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 24
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 25
+      },
+      {
+        "color": "Stone",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "Stone",
+        "size": "M",
+        "stock": 25
+      },
+      {
+        "color": "Stone",
+        "size": "L",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-6",
+    "name": "Heavyweight Boxy Pocket Tee",
+    "category": "T-Shirts",
+    "brand": "ModernClothes Studio",
+    "price": 179000,
+    "originalPrice": null,
+    "description": "Boxy fit pocket t-shirt featuring reinforced collar ribbing and a clean chest pocket. Built for durability and structured form.",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White",
+      "Heather Grey",
+      "Dark Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 30,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "Heather Grey",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "color": "Heather Grey",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Heather Grey",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "color": "Heather Grey",
+        "size": "XL",
+        "stock": 16
+      },
+      {
+        "color": "Dark Olive",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "color": "Dark Olive",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Dark Olive",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "Dark Olive",
+        "size": "XL",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "id": "prod-7",
+    "name": "Slim-Tapered Raw Denim Jeans",
+    "category": "Pants",
+    "brand": "Vanguard",
+    "price": 559000,
+    "originalPrice": 699000,
+    "description": "Unwashed 14oz Japanese selvedge denim designed to mold uniquely to your body over time. Finished with classic contrast stitching and antique hardware.",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Indigo Raw",
+      "Washed Black"
+    ],
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 14,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Indigo Raw",
+        "size": "30",
+        "stock": 11
+      },
+      {
+        "color": "Indigo Raw",
+        "size": "32",
+        "stock": 21
+      },
+      {
+        "color": "Indigo Raw",
+        "size": "34",
+        "stock": 5
+      },
+      {
+        "color": "Indigo Raw",
+        "size": "36",
+        "stock": 17
+      },
+      {
+        "color": "Washed Black",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "color": "Washed Black",
+        "size": "32",
+        "stock": 22
+      },
+      {
+        "color": "Washed Black",
+        "size": "34",
+        "stock": 0
+      },
+      {
+        "color": "Washed Black",
+        "size": "36",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-8",
+    "name": "Minimalist Suede Chelsea Boots",
+    "category": "Footwear",
+    "brand": "Atelier Noir",
+    "price": 999000,
+    "originalPrice": 1250000,
+    "description": "Luxurious calfskin suede chelsea boots with elastic side gussets and sleek almond toe shape. Adds refined elevation to any tailored or casual ensemble.",
+    "image": "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Taupe",
+      "Black"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "stock": 8,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Taupe",
+        "size": "40",
+        "stock": 17
+      },
+      {
+        "color": "Taupe",
+        "size": "41",
+        "stock": 21
+      },
+      {
+        "color": "Taupe",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Taupe",
+        "size": "43",
+        "stock": 18
+      },
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 16
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 16
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "prod-9",
+    "name": "Minimalist Striped Cotton Tee",
+    "category": "T-Shirts",
+    "brand": "Knit & Co",
+    "price": 165000,
+    "originalPrice": 210000,
+    "description": "Classic French-stripe motif on breathable combed cotton jersey. Perfect for an effortless coastal aesthetic.",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Navy/White",
+      "Black/White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Navy/White",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "Navy/White",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Navy/White",
+        "size": "L",
+        "stock": 23
+      },
+      {
+        "color": "Navy/White",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "color": "Black/White",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "Black/White",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Black/White",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "Black/White",
+        "size": "XL",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "id": "prod-10",
+    "name": "Waterproof Technical Windbreaker",
+    "category": "Outerwear",
+    "brand": "Vanguard",
+    "price": 749000,
+    "originalPrice": 899000,
+    "description": "Lightweight weather-resistant jacket equipped with sealed seams, adjustable hood, and secure zip pockets.",
+    "image": "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Sage",
+      "Rust"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "color": "Sage",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "color": "Sage",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Sage",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "color": "Rust",
+        "size": "M",
+        "stock": 17
+      },
+      {
+        "color": "Rust",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "Rust",
+        "size": "XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "prod-11",
+    "name": "Casual Drawstring Linen Pants",
+    "category": "Pants",
+    "brand": "ModernClothes Studio",
+    "price": 349000,
+    "originalPrice": null,
+    "description": "Relaxed-fit trousers crafted from airy European flax linen, featuring an elasticated drawstring waistband.",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White",
+      "Beige",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "color": "Beige",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "Beige",
+        "size": "M",
+        "stock": 23
+      },
+      {
+        "color": "Beige",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "prod-12",
+    "name": "Chunky Runner Performance Sneakers",
+    "category": "Footwear",
+    "brand": "Vanguard",
+    "price": 829000,
+    "originalPrice": 999000,
+    "description": "Tech-infused lifestyle runner featuring mixed-material mesh uppers and sculptural shock-absorbing soles.",
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White/Grey",
+      "All Black",
+      "Multicolor"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": 16,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "White/Grey",
+        "size": "40",
+        "stock": 20
+      },
+      {
+        "color": "White/Grey",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "color": "White/Grey",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "White/Grey",
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "color": "White/Grey",
+        "size": "44",
+        "stock": 16
+      },
+      {
+        "color": "White/Grey",
+        "size": "45",
+        "stock": 2
+      },
+      {
+        "color": "All Black",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "color": "All Black",
+        "size": "41",
+        "stock": 1
+      },
+      {
+        "color": "All Black",
+        "size": "42",
+        "stock": 21
+      },
+      {
+        "color": "All Black",
+        "size": "43",
+        "stock": 8
+      },
+      {
+        "color": "All Black",
+        "size": "44",
+        "stock": 3
+      },
+      {
+        "color": "All Black",
+        "size": "45",
+        "stock": 21
+      },
+      {
+        "color": "Multicolor",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "color": "Multicolor",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "color": "Multicolor",
+        "size": "42",
+        "stock": 8
+      },
+      {
+        "color": "Multicolor",
+        "size": "43",
+        "stock": 12
+      },
+      {
+        "color": "Multicolor",
+        "size": "44",
+        "stock": 5
+      },
+      {
+        "color": "Multicolor",
+        "size": "45",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "prod-13",
+    "name": "Vintage Washed Graphic Tee",
+    "category": "T-Shirts",
+    "brand": "Atelier Noir",
+    "price": 189000,
+    "originalPrice": 230000,
+    "description": "Tee treated with a special enzyme wash for an authentic vintage hand-feel and faded aesthetic.",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Faded Black",
+      "Vintage Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 28,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Faded Black",
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "color": "Faded Black",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Faded Black",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "Faded Black",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "color": "Vintage Grey",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "color": "Vintage Grey",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "Vintage Grey",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "color": "Vintage Grey",
+        "size": "XL",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "id": "prod-14",
+    "name": "Classic Denim Trucker Jacket",
+    "category": "Outerwear",
+    "brand": "ModernClothes Studio",
+    "price": 599000,
+    "originalPrice": 749000,
+    "description": "Timeless denim jacket constructed from rigid 13oz cotton denim with branded metal shank buttons.",
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Vintage Indigo",
+      "Washed Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Vintage Indigo",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "Vintage Indigo",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "color": "Vintage Indigo",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "color": "Vintage Indigo",
+        "size": "XL",
+        "stock": 14
+      },
+      {
+        "color": "Washed Black",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "Washed Black",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Washed Black",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "Washed Black",
+        "size": "XL",
+        "stock": 23
+      }
+    ]
+  },
+  {
+    "id": "prod-15",
+    "name": "Tailored Slim Chinos",
+    "category": "Pants",
+    "brand": "Knit & Co",
+    "price": 329000,
+    "originalPrice": null,
+    "description": "Versatile slim-fit chinos crafted from stretch cotton twill for maximum comfort throughout the workday.",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa809b869a19?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Khaki",
+      "Navy",
+      "Olive",
+      "Charcoal"
+    ],
+    "sizes": [
+      "29",
+      "31",
+      "33",
+      "35"
+    ],
+    "stock": 25,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Khaki",
+        "size": "29",
+        "stock": 11
+      },
+      {
+        "color": "Khaki",
+        "size": "31",
+        "stock": 2
+      },
+      {
+        "color": "Khaki",
+        "size": "33",
+        "stock": 1
+      },
+      {
+        "color": "Khaki",
+        "size": "35",
+        "stock": 9
+      },
+      {
+        "color": "Navy",
+        "size": "29",
+        "stock": 21
+      },
+      {
+        "color": "Navy",
+        "size": "31",
+        "stock": 7
+      },
+      {
+        "color": "Navy",
+        "size": "33",
+        "stock": 12
+      },
+      {
+        "color": "Navy",
+        "size": "35",
+        "stock": 5
+      },
+      {
+        "color": "Olive",
+        "size": "29",
+        "stock": 6
+      },
+      {
+        "color": "Olive",
+        "size": "31",
+        "stock": 25
+      },
+      {
+        "color": "Olive",
+        "size": "33",
+        "stock": 24
+      },
+      {
+        "color": "Olive",
+        "size": "35",
+        "stock": 15
+      },
+      {
+        "color": "Charcoal",
+        "size": "29",
+        "stock": 3
+      },
+      {
+        "color": "Charcoal",
+        "size": "31",
+        "stock": 6
+      },
+      {
+        "color": "Charcoal",
+        "size": "33",
+        "stock": 13
+      },
+      {
+        "color": "Charcoal",
+        "size": "35",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "prod-16",
+    "name": "Minimalist Leather Slip-Ons",
+    "category": "Footwear",
+    "brand": "Atelier Noir",
+    "price": 589000,
+    "originalPrice": 699000,
+    "description": "Sleek slip-on shoes crafted from smooth full-grain leather, featuring cushioned insoles for effortless wear.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Dark Brown"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "stock": 12,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 2
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "color": "Dark Brown",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "color": "Dark Brown",
+        "size": "41",
+        "stock": 21
+      },
+      {
+        "color": "Dark Brown",
+        "size": "42",
+        "stock": 17
+      },
+      {
+        "color": "Dark Brown",
+        "size": "43",
+        "stock": 25
+      }
+    ]
+  },
+  {
+    "id": "prod-17",
+    "name": "Premium Merino Wool Long-Sleeve",
+    "category": "T-Shirts",
+    "brand": "Atelier Noir",
+    "price": 299000,
+    "originalPrice": 379000,
+    "description": "Luxuriously soft fine-gauge merino wool base layer offering exceptional thermal regulation.",
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Oatmeal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Charcoal",
+        "size": "S",
+        "stock": 25
+      },
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Charcoal",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Charcoal",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "color": "Oatmeal",
+        "size": "S",
+        "stock": 19
+      },
+      {
+        "color": "Oatmeal",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Oatmeal",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "color": "Oatmeal",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-18",
+    "name": "Quilted Lightweight Puffer Vest",
+    "category": "Outerwear",
+    "brand": "Vanguard",
+    "price": 549000,
+    "originalPrice": 650000,
+    "description": "Sleek diamond-quilted gilet filled with synthetic down insulation for core warmth without bulk.",
+    "image": "https://images.unsplash.com/photo-1548883354-7622d03aca27?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 19
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 22
+      },
+      {
+        "color": "Olive",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Olive",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Olive",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 25
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 25
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "prod-19",
+    "name": "Cargo Utility Trousers",
+    "category": "Pants",
+    "brand": "Vanguard",
+    "price": 459000,
+    "originalPrice": 539000,
+    "description": "Functional streetwear trousers featuring multiple utility pockets and adjustable ankle cuffs.",
+    "image": "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Olive Drab",
+      "Desert"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 21,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "color": "Olive Drab",
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "color": "Olive Drab",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "color": "Olive Drab",
+        "size": "L",
+        "stock": 24
+      },
+      {
+        "color": "Olive Drab",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "color": "Desert",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "Desert",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Desert",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "color": "Desert",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-20",
+    "name": "High-Top Canvas Sneakers",
+    "category": "Footwear",
+    "brand": "ModernClothes Studio",
+    "price": 429000,
+    "originalPrice": null,
+    "description": "Durable cotton canvas high-tops featuring vulcanized rubber toe caps and rubber outsoles.",
+    "image": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Optical White",
+      "Black"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 26,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Optical White",
+        "size": "39",
+        "stock": 17
+      },
+      {
+        "color": "Optical White",
+        "size": "40",
+        "stock": 20
+      },
+      {
+        "color": "Optical White",
+        "size": "41",
+        "stock": 13
+      },
+      {
+        "color": "Optical White",
+        "size": "42",
+        "stock": 25
+      },
+      {
+        "color": "Optical White",
+        "size": "43",
+        "stock": 13
+      },
+      {
+        "color": "Optical White",
+        "size": "44",
+        "stock": 18
+      },
+      {
+        "color": "Black",
+        "size": "39",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 21
+      },
+      {
+        "color": "Black",
+        "size": "44",
+        "stock": 23
+      }
+    ]
+  },
+  {
+    "id": "prod-21",
+    "name": "Acid Wash Oversized Tee",
+    "category": "T-Shirts",
+    "brand": "Urban Loom",
+    "price": 189000,
+    "originalPrice": 229000,
+    "description": "Edgy acid-wash pattern applied to a heavy cotton jersey base for a distinct grunge-revival look.",
+    "image": "https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Acid Grey",
+      "Acid Brown"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Acid Grey",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "Acid Grey",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "color": "Acid Grey",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "color": "Acid Grey",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "color": "Acid Brown",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "color": "Acid Brown",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "color": "Acid Brown",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "Acid Brown",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-22",
+    "name": "Shearling Collar Leather Jacket",
+    "category": "Outerwear",
+    "brand": "Atelier Noir",
+    "price": 1450000,
+    "originalPrice": 1750000,
+    "description": "Premium faux-leather aviator jacket featuring a plush detachable shearling collar and heavy-duty hardware.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black/Black",
+      "Brown/Cream"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Black/Black",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "Black/Black",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "Black/Black",
+        "size": "XL",
+        "stock": 23
+      },
+      {
+        "color": "Brown/Cream",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "Brown/Cream",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "Brown/Cream",
+        "size": "XL",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "id": "prod-23",
+    "name": "Relaxed Fit Corduroy Trousers",
+    "category": "Pants",
+    "brand": "Knit & Co",
+    "price": 419000,
+    "originalPrice": 499000,
+    "description": "Wide-wale cotton corduroy trousers offering supreme warmth, texture, and relaxed tailoring.",
+    "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Dark Brown",
+      "Cream",
+      "Forest Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 13,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Dark Brown",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "Dark Brown",
+        "size": "M",
+        "stock": 22
+      },
+      {
+        "color": "Dark Brown",
+        "size": "L",
+        "stock": 23
+      },
+      {
+        "color": "Dark Brown",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "color": "Cream",
+        "size": "S",
+        "stock": 19
+      },
+      {
+        "color": "Cream",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "color": "Cream",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "Cream",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Forest Green",
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "color": "Forest Green",
+        "size": "M",
+        "stock": 13
+      },
+      {
+        "color": "Forest Green",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "color": "Forest Green",
+        "size": "XL",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "prod-24",
+    "name": "Ultra-Lightweight Running Shoes",
+    "category": "Footwear",
+    "brand": "Vanguard",
+    "price": 699000,
+    "originalPrice": 850000,
+    "description": "Engineered knit upper providing breathability and responsive cushioning for active lifestyles.",
+    "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Grey/White",
+      "Neon Blue",
+      "Black"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 17,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Grey/White",
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "color": "Grey/White",
+        "size": "41",
+        "stock": 19
+      },
+      {
+        "color": "Grey/White",
+        "size": "42",
+        "stock": 10
+      },
+      {
+        "color": "Grey/White",
+        "size": "43",
+        "stock": 24
+      },
+      {
+        "color": "Grey/White",
+        "size": "44",
+        "stock": 1
+      },
+      {
+        "color": "Neon Blue",
+        "size": "40",
+        "stock": 1
+      },
+      {
+        "color": "Neon Blue",
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "color": "Neon Blue",
+        "size": "42",
+        "stock": 24
+      },
+      {
+        "color": "Neon Blue",
+        "size": "43",
+        "stock": 2
+      },
+      {
+        "color": "Neon Blue",
+        "size": "44",
+        "stock": 16
+      },
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 15
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 13
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 13
+      },
+      {
+        "color": "Black",
+        "size": "44",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "prod-25",
+    "name": "Ribbed Cotton Knit Tank Top",
+    "category": "T-Shirts",
+    "brand": "ModernClothes Studio",
+    "price": 119000,
+    "originalPrice": null,
+    "description": "Form-fitting ribbed tank top made from high-grade stretch cotton. Perfect for warm weather layering.",
+    "image": "https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 35,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 24
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Grey",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "Grey",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "prod-26",
+    "name": "Lightweight Linen Blend Blazer",
+    "category": "Outerwear",
+    "brand": "Atelier Noir",
+    "price": 799000,
+    "originalPrice": 950000,
+    "description": "Unstructured blazer tailored from an airy linen-cotton blend, designed for smart-casual warm-weather occasions.",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Beige",
+      "Navy",
+      "Light Grey"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Beige",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "color": "Beige",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "Beige",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "color": "Light Grey",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Light Grey",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "color": "Light Grey",
+        "size": "XL",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "prod-27",
+    "name": "Premium Tracksuit Jogger Pants",
+    "category": "Pants",
+    "brand": "Vanguard",
+    "price": 369000,
+    "originalPrice": 449000,
+    "description": "Heavyweight fleece joggers featuring tapered legs, ribbed cuffs, and secure zipper pockets.",
+    "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Heather Grey",
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 24,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Heather Grey",
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "color": "Heather Grey",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "color": "Heather Grey",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "Heather Grey",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "color": "Navy",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 20
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "prod-28",
+    "name": "Waterproof Outdoor Hiking Boots",
+    "category": "Footwear",
+    "brand": "Vanguard",
+    "price": 1150000,
+    "originalPrice": 1390000,
+    "description": "Rugged all-weather boots featuring waterproof membranes, robust traction outsoles, and padded ankle support.",
+    "image": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Tan",
+      "Dark Brown",
+      "Black"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "stock": 7,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Tan",
+        "size": "40",
+        "stock": 24
+      },
+      {
+        "color": "Tan",
+        "size": "41",
+        "stock": 11
+      },
+      {
+        "color": "Tan",
+        "size": "42",
+        "stock": 13
+      },
+      {
+        "color": "Tan",
+        "size": "43",
+        "stock": 21
+      },
+      {
+        "color": "Tan",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "color": "Tan",
+        "size": "45",
+        "stock": 4
+      },
+      {
+        "color": "Dark Brown",
+        "size": "40",
+        "stock": 14
+      },
+      {
+        "color": "Dark Brown",
+        "size": "41",
+        "stock": 19
+      },
+      {
+        "color": "Dark Brown",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Dark Brown",
+        "size": "43",
+        "stock": 19
+      },
+      {
+        "color": "Dark Brown",
+        "size": "44",
+        "stock": 1
+      },
+      {
+        "color": "Dark Brown",
+        "size": "45",
+        "stock": 16
+      },
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 17
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "44",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "45",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "prod-29",
+    "name": "Organic Cotton Crewneck Tee",
+    "category": "T-Shirts",
+    "brand": "Knit & Co",
+    "price": 139000,
+    "originalPrice": null,
+    "description": "Eco-friendly 100% organic cotton tee with a clean classic fit and ultra-soft feel.",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "White",
+      "Olive",
+      "Sand",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 40,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 17
+      },
+      {
+        "color": "Olive",
+        "size": "S",
+        "stock": 24
+      },
+      {
+        "color": "Olive",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "color": "Olive",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "color": "Olive",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "color": "Sand",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "color": "Sand",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Sand",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "color": "Sand",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 22
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "prod-30",
+    "name": "Double-Breasted Wool Peacoat",
+    "category": "Outerwear",
+    "brand": "Atelier Noir",
+    "price": 1199000,
+    "originalPrice": 1499000,
+    "description": "Classic naval-inspired peacoat tailored from thick wool-blend cloth with broad lapels and anchor-embossed buttons.",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Navy",
+      "Charcoal Black"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "color": "Charcoal Black",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "color": "Charcoal Black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Charcoal Black",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-31",
+    "name": "Pleated Cropped Trousers",
+    "category": "Pants",
+    "brand": "ModernClothes Studio",
+    "price": 379000,
+    "originalPrice": 450000,
+    "description": "Modern ankle-length tailored trousers with single pleats, styled ideally for contemporary footwear displays.",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Grey",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "color": "Grey",
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "color": "Grey",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "color": "Grey",
+        "size": "XL",
+        "stock": 13
+      },
+      {
+        "color": "Olive",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "color": "Olive",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "color": "Olive",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "color": "Olive",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-32",
+    "name": "Classic Leather Penny Loafers",
+    "category": "Footwear",
+    "brand": "Atelier Noir",
+    "price": 849000,
+    "originalPrice": 1050000,
+    "description": "Handcrafted leather penny loafers featuring traditional saddle straps and durable leather soles.",
+    "image": "https://images.unsplash.com/photo-1533867617858-e7d97e0afd8b?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Black",
+      "Burgundy",
+      "Dark Brown"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "stock": 11,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Black",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "color": "Black",
+        "size": "41",
+        "stock": 14
+      },
+      {
+        "color": "Black",
+        "size": "42",
+        "stock": 10
+      },
+      {
+        "color": "Black",
+        "size": "43",
+        "stock": 17
+      },
+      {
+        "color": "Burgundy",
+        "size": "40",
+        "stock": 24
+      },
+      {
+        "color": "Burgundy",
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "color": "Burgundy",
+        "size": "42",
+        "stock": 8
+      },
+      {
+        "color": "Burgundy",
+        "size": "43",
+        "stock": 14
+      },
+      {
+        "color": "Dark Brown",
+        "size": "40",
+        "stock": 14
+      },
+      {
+        "color": "Dark Brown",
+        "size": "41",
+        "stock": 1
+      },
+      {
+        "color": "Dark Brown",
+        "size": "42",
+        "stock": 22
+      },
+      {
+        "color": "Dark Brown",
+        "size": "43",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "prod-33",
+    "name": "Seamless Athletic Training Tee",
+    "category": "T-Shirts",
+    "brand": "Vanguard",
+    "price": 199000,
+    "originalPrice": 250000,
+    "description": "Moisture-wicking seamless activewear shirt designed to eliminate chafing during intensive workouts.",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Neon Green",
+      "Black",
+      "Electric Blue"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Neon Green",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "color": "Neon Green",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "color": "Neon Green",
+        "size": "L",
+        "stock": 25
+      },
+      {
+        "color": "Neon Green",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "color": "Electric Blue",
+        "size": "S",
+        "stock": 22
+      },
+      {
+        "color": "Electric Blue",
+        "size": "M",
+        "stock": 25
+      },
+      {
+        "color": "Electric Blue",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "color": "Electric Blue",
+        "size": "XL",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "id": "prod-34",
+    "name": "Technical Waterproof Parka",
+    "category": "Outerwear",
+    "brand": "Vanguard",
+    "price": 1299000,
+    "originalPrice": 1599000,
+    "description": "Extended-length weatherproof parka featuring thermal lining, multiple utility pockets, and storm flaps.",
+    "image": "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Olive Green",
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "isFeatured": true,
+    "variantInventory": [
+      {
+        "color": "Olive Green",
+        "size": "M",
+        "stock": 23
+      },
+      {
+        "color": "Olive Green",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "Olive Green",
+        "size": "XL",
+        "stock": 21
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 23
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 18
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "color": "Navy",
+        "size": "XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "prod-35",
+    "name": "Slim Fit Stretch Jeans",
+    "category": "Pants",
+    "brand": "ModernClothes Studio",
+    "price": 499000,
+    "originalPrice": 599000,
+    "description": "Comfortable denim jeans featuring elastane blend for flex movement while maintaining a sharp slim silhouette.",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Light Wash",
+      "Dark Wash",
+      "Black"
+    ],
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 20,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Light Wash",
+        "size": "30",
+        "stock": 23
+      },
+      {
+        "color": "Light Wash",
+        "size": "32",
+        "stock": 2
+      },
+      {
+        "color": "Light Wash",
+        "size": "34",
+        "stock": 2
+      },
+      {
+        "color": "Light Wash",
+        "size": "36",
+        "stock": 6
+      },
+      {
+        "color": "Dark Wash",
+        "size": "30",
+        "stock": 6
+      },
+      {
+        "color": "Dark Wash",
+        "size": "32",
+        "stock": 0
+      },
+      {
+        "color": "Dark Wash",
+        "size": "34",
+        "stock": 6
+      },
+      {
+        "color": "Dark Wash",
+        "size": "36",
+        "stock": 25
+      },
+      {
+        "color": "Black",
+        "size": "30",
+        "stock": 0
+      },
+      {
+        "color": "Black",
+        "size": "32",
+        "stock": 14
+      },
+      {
+        "color": "Black",
+        "size": "34",
+        "stock": 13
+      },
+      {
+        "color": "Black",
+        "size": "36",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "prod-36",
+    "name": "Slip-On Canvas Espadrilles",
+    "category": "Footwear",
+    "brand": "Knit & Co",
+    "price": 329000,
+    "originalPrice": 399000,
+    "description": "Summer-ready casual slip-on shoes featuring breathable canvas uppers and traditional jute-wrapped soles.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop",
+    "colors": [
+      "Navy",
+      "Beige",
+      "Striped Blue"
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 15,
+    "isFeatured": false,
+    "variantInventory": [
+      {
+        "color": "Navy",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "color": "Navy",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "color": "Beige",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "color": "Striped Blue",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "color": "Striped Blue",
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "color": "Striped Blue",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "color": "Striped Blue",
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "color": "Striped Blue",
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  }
+]

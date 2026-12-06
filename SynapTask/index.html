@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynapTask — Modern Todo & Idea Growth</title>
+    <!-- Terapkan tema tersimpan sebelum render pertama, agar animasi pembuka mengikuti tema aktif -->
+    <script>try{var t=localStorage.getItem('synaptask_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+    <link rel="icon" type="image/png" href="assets/image/logo-mark.png">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- OPENING ANIMATION (Sequential Text Reveal) — murni CSS, tidak menghalangi interaksi -->
+    <div id="introOverlay" class="intro" aria-hidden="true">
+        <div class="intro-word"><span class="intro-char intro-accent" style="--i:0">S</span><span class="intro-char intro-accent" style="--i:1">y</span><span class="intro-char intro-accent" style="--i:2">n</span><span class="intro-char intro-accent" style="--i:3">a</span><span class="intro-char intro-accent" style="--i:4">p</span><span class="intro-char" style="--i:5">T</span><span class="intro-char" style="--i:6">a</span><span class="intro-char" style="--i:7">s</span><span class="intro-char" style="--i:8">k</span> <img class="intro-char" style="--i:9" src="assets/image/logo-mark.png">  </div>
+    </div>
+    <script>setTimeout(function(){var e=document.getElementById('introOverlay');if(e&&e.parentNode)e.parentNode.removeChild(e);},2500);</script>
+
+    <div class="app-container">
+        <!-- MOBILE HEADER BAR -->
+        <header class="mobile-top-bar">
+            <button id="mobileMenuToggle" class="icon-btn" title="Buka Menu"><i class="fas fa-bars"></i></button>
+            <div class="brand">
+                <img class="brand-mark" src="assets/image/logo-mark.png" alt="">
+                <span class="brand-name"><b>Synap</b>Task</span>
+            </div>
+            <button id="themeToggleBtnMobile" class="icon-btn theme-switch" title="Ganti Tema"><i class="fas fa-moon"></i></button>
+        </header>
+
+        <!-- SIDEBAR: Folder & Navigasi -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <img class="brand-mark" src="assets/image/logo-mark.png" alt="">
+                    <div class="brand-text">
+                        <span class="brand-name"><b>Synap</b>Task</span>
+                        <span class="brand-tagline">Modern Todo &amp; Idea Growth</span>
+                    </div>
+                </div>
+                <button id="themeToggleBtn" class="icon-btn theme-switch desktop-only" title="Ganti Tema"><i class="fas fa-moon"></i></button>
+                <button id="closeSidebarBtn" class="icon-btn mobile-only" title="Tutup Menu"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="folder-section">
+                <div class="section-title">
+                    <span>Folder</span>
+                    <button id="addFolderBtn" class="icon-btn-sm" title="Tambah Folder"><i class="fas fa-plus"></i></button>
+                </div>
+                <ul id="folderList" class="folder-list">
+                    <!-- Rendered via JS -->
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="viewTrashBtn" class="sidebar-link"><i class="fas fa-trash-alt"></i> Riwayat Penghapusan (<span id="trashCount">0</span>)</button>
+            </div>
+        </aside>
+
+        <!-- SIDEBAR OVERLAY FOR MOBILE -->
+        <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+            <!-- Header Utama -->
+            <header class="main-header">
+                <div class="header-title">
+                    <h1 id="currentFolderTitle">Semua Kegiatan</h1>
+                    <p id="currentFolderDesc">Kelola tugas, jadwal, dan idemu di satu tempat.</p>
+                </div>
+                <div class="search-box">
+                    <input type="search" id="searchInput" placeholder="Cari kegiatan..." aria-label="Cari kegiatan">
+                    <i class="fas fa-search"></i>
+                </div>
+            </header>
+
+            <!-- Form Input Kegiatan & Format Teks -->
+            <section class="task-form-section">
+                <form id="taskForm">
+                    <div class="form-row">
+                        <input type="text" id="taskTitleInput" placeholder="Judul kegiatan" aria-label="Judul kegiatan" required>
+                        <div class="date-field">
+                            <div class="date-input-wrap">
+                                <input type="datetime-local" id="taskDeadlineInput" aria-label="Pilih tanggal tenggat" required>
+                                <span class="date-placeholder" aria-hidden="true">Pilih tanggal</span>
+                            </div>
+                        </div>
+                        <select id="taskFolderSelect" aria-label="Folder">
+                            <!-- Options via JS -->
+                        </select>
+                    </div>
+
+                    <!-- Toolbar Format Teks (Visual Editor Commands) -->
+                    <div class="format-toolbar">
+                        <button type="button" data-command="formatBlock" data-value="h2" title="Judul"><i class="fas fa-heading"></i> H</button>
+                        <button type="button" data-command="formatBlock" data-value="h3" title="Subjudul"><i class="fas fa-subscript"></i> Sub</button>
+                        <button type="button" data-command="bold" title="Bold"><i class="fas fa-bold"></i></button>
+                        <button type="button" data-command="italic" title="Italic"><i class="fas fa-italic"></i></button>
+                        <button type="button" data-command="insertUnorderedList" title="Daftar berpoin"><i class="fas fa-list-ul"></i></button>
+                        <button type="button" data-command="insertOrderedList" title="Daftar bernomor"><i class="fas fa-list-ol"></i></button>
+                    </div>
+
+                    <!-- Mengganti textarea dengan contenteditable div -->
+                    <div id="taskContentInput" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Catatan atau ide" class="editor-content" data-placeholder="Tulis catatan atau idemu di sini..."></div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary"><i class="fas fa-plus-circle"></i> Tambah Kegiatan</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Daftar List Jadwal -->
+            <section class="task-list-section">
+                <div class="list-header">
+                    <div>
+                        <h2>Daftar Jadwal</h2>
+                        <span id="taskCounter" style="color: var(--text-muted); font-size: 0.85rem;">0 tugas ditampilkan</span>
+                    </div>
+                    <!-- Kontrol Filter & Sorting -->
+                    <div class="list-controls">
+                        <div class="filter-tabs">
+                            <button class="filter-btn active" data-filter="all">Semua</button>
+                            <button class="filter-btn" data-filter="active">Aktif</button>
+                            <button class="filter-btn" data-filter="completed">Selesai</button>
+                        </div>
+                        <select id="sortSelect" class="sort-select" title="Urutkan Tugas" aria-label="Urutkan tugas">
+                            <option value="newest">Terbaru</option>
+                            <option value="deadline">Tenggat Terdekat</option>
+                            <option value="title">Judul (A-Z)</option>
+                        </select>
+                        <button id="clearCompletedBtn" class="btn-secondary-sm" title="Pindahkan semua tugas selesai ke riwayat"><i class="fas fa-check-double"></i> Bersihkan Selesai</button>
+                    </div>
+                </div>
+                <div id="taskList" class="task-grid">
+                    <!-- Rendered via JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL TAMBAH FOLDER -->
+    <div id="folderModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="folderModalTitle" aria-describedby="folderModalDesc">
+        <form id="folderForm" class="modal-card form" novalidate>
+            <div class="modal-header-flex">
+                <div>
+                    <h3 id="folderModalTitle">Tambah Folder</h3>
+                    <p id="folderModalDesc">Kelompokkan kegiatan agar lebih mudah ditemukan.</p>
+                </div>
+                <button type="button" id="closeFolderBtn" class="icon-btn" aria-label="Tutup"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="field">
+                <label for="folderNameInput">Nama Folder</label>
+                <input type="text" id="folderNameInput" placeholder="Contoh: Belajar" autocomplete="off" aria-describedby="folderError" aria-invalid="false">
+                <p id="folderError" class="field-error" role="alert" hidden></p>
+            </div>
+            <div class="modal-actions">
+                <button type="button" id="folderCancelBtn" class="btn-secondary">Batal</button>
+                <button type="submit" class="btn-primary">Buat Folder</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- MODAL POPUP KONFIRMASI -->
+    <div id="confirmModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <div class="modal-icon"><i class="fas fa-exclamation-triangle"></i></div>
+            <h3 id="modalTitle">Konfirmasi Hapus</h3>
+            <p id="modalDesc">Apakah kamu yakin ingin menghapus item ini? Tindakan ini tidak bisa dibatalkan jika dihapus permanen.</p>
+            <div class="modal-actions">
+                <button id="modalCancelBtn" class="btn-secondary">Batal</button>
+                <button id="modalConfirmBtn" class="btn-danger">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL RIWAYAT SAMPAH / TRASH -->
+    <div id="trashModal" class="modal-overlay hidden">
+        <div class="modal-card wide">
+            <div class="modal-header-flex">
+                <h3>Riwayat Penghapusan</h3>
+                <button id="closeTrashBtn" class="icon-btn" title="Tutup"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="trashList" class="trash-list">
+                <!-- Rendered via JS -->
+            </div>
+            <div class="modal-actions">
+                <button id="clearTrashBtn" class="btn-danger">Kosongkan Riwayat</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WADAH TOAST (diisi via JS; role=status agar dibacakan pembaca layar tanpa mengambil fokus) -->
+    <div id="toastRegion" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
